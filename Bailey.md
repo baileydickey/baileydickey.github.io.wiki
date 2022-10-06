@@ -1,0 +1,1 @@
+![Bailey standing and smiling in front of the Seattle waterfront.](<a href="https://imgur.com/4NnZCdv"><img src="https://i.imgur.com/4NnZCdv.jpg" title="source: imgur.com" /></a># ## )
